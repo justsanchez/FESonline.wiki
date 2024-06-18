@@ -76,7 +76,7 @@ In `main.css`, _its in the main css incase of the use of more modals across the 
 ```
 
 Using the button class `class= "button`, I use JS to add event listeners, specifically 'click'.
-So when the user clicks on a **specific** modal, it pulls its `id="memebersNamePOPUP"` to open up **their** modal by switching the `display: none;` to `display: block;`
+So when the user clicks on a **specific** modal, it pulls its `href="memebersNamePOPUP"` to open up **their** modal by switching the `display: none;` to `display: block;`
 
 In `script.js`
 ```javascript
