@@ -3,7 +3,7 @@ Let me know on Discord on what to add here if anything is a little confusing. Il
 
 ## Modal Functionality Overview
 
-_Short Lore: It took me three attempts to get the Modal Functionality down. This is my attempt on making a modal because youtube or chatGPT were not cooking what i wanted._
+_Short Lore: It took me three attempts to get the Modal Functionality down. This is my attempt at making a modal using cards._
 
 Anyways, my initial goal with the modal was to showcase every member with a short biography of themselves. 
 Potential companies/recruiters can visit the website to access those active in FES easily and their roles and important links.
