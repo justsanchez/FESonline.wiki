@@ -1,4 +1,3 @@
-<br>
 Let me know on Discord on what to add here if anything is a little confusing. Ill make sure to add onto this in the future
 
 ## Modal Functionality Overview
