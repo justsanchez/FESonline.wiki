@@ -153,7 +153,7 @@ modalLinks.forEach(link => {
             </div>
 ```
 
-### **Important Notes**
+### **Important Notes for updating events**
 `uniqueEventID` is a unique identifier for each event div, A script runs every time the page is rendered and checks ```<p class="date" 
                 style="display: none;"
                 >YEAR-MN-DN
