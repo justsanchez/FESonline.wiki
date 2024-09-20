@@ -118,3 +118,47 @@ modalLinks.forEach(link => {
 });
 ```
 
+## Updating Events
+
+```HTML
+<div class="eventBox"  id = "uniqueEventID">
+                <p class="date" 
+                style="display: none;"
+                >YEAR-MN-DN
+                </p>
+   
+                <div class="eventImgBox">
+                <img class="imgSizing" src="enterSourceHere/imageFromFolder" alt="Sample Img Here (always try to fill this out)">
+                </div>
+                <div class="infoBox">
+                    <div class="eventTitle">
+                        <p>Title Here</p>
+                    </div>
+
+                    <div class="eventInfo">
+                        <p>
+                            <i class="fa fa-calendar" aria-hidden="true"></i> Day, Mon DayNum (edit date here)
+                             |
+                             <i class="fa fa-clock-o" aria-hidden="true"></i> Hour Start - Hour End (edit time here)
+                        </p>
+                        <p>
+                             <i class="fa fa-map-marker" aria-hidden="true"></i> Location (edit location here)
+                        </p>
+                    </div>
+                    <div class="eventDesc">
+                        <p>sajkndsakjdnas dnjkasnjkdjaksjd dasjdsajkdns dsajdnasndjk daskndsakjdjsa sjandasknjd!</p>
+                    </div>
+
+                </div>
+            </div>
+```
+
+### **Important Notes**
+`uniqueEventID` is a unique identifier for each event div, A script runs every time the page is rendered and checks ```<p class="date" 
+                style="display: none;"
+                >YEAR-MN-DN
+                </p>```. If the date within the `date` class is earlier than today, the script automatically hides the entire event div using the `uniqueEventID`, so the naming of the ID is crucial for this script to be successful. This eliminates the need for the developer to manually update the page for past events.
+
+
+
+
