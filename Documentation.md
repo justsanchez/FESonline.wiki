@@ -24,7 +24,7 @@ First there's 'Cards'. Essentially the mini preview of each member
 
 <img width="325" alt="Screenshot 2024-06-18 at 12 58 08 AM" src="https://github.com/justsanchez/FESonline.github.io/assets/135465103/c996b6ed-2647-4320-abbf-d999bb0b0066">
 
-The all-round **IMG**, and **ABOUT**, and now *Members Name** (S/O Jovani) text are wrapped around `<a>` tags that are used to call the modal popup for that specific 'Card'. _Meaning if the image or the about text is clicked, the modal opens_
+The all-round **IMG**, and **ABOUT**, and now **Members Name** (S/O Jovani) text are wrapped around `<a>` tags that are used to call the modal popup for that specific 'Card'. _Meaning if the image or the about text is clicked, the modal opens_
 <br>
 ```html
 <a class="button" href="#memebersNamePOPUP">
