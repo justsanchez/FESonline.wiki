@@ -150,7 +150,7 @@ modalLinks.forEach(link => {
                     </div>
 
                 </div>
-            </div>
+</div>
 ```
 
 ### **Important Notes for updating events**
