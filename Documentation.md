@@ -26,6 +26,7 @@ First there's 'Cards'. Essentially the mini preview of each member
 
 The all-round **IMG**, and **ABOUT**, and now **Members Name** (S/O Jovani) text are wrapped around `<a>` tags that are used to call the modal popup for that specific 'Card'. _Meaning if the image or the about or the members name text is clicked, the modal opens_
 <br>
+This what called the modal to display
 ```html
 <a class="button" href="#memebersNamePOPUP">
 </a>
@@ -120,6 +121,7 @@ modalLinks.forEach(link => {
 
 ## Updating Events
 
+This is the template for the events  
 ```HTML
 <div class="eventBox"  id = "uniqueEventID">
                 <p class="date" 
