@@ -83,7 +83,7 @@ Modal Blue-print (what is shown to the user after clicking the card)
                         </div>
                     </div>
                 </div>
-            </div>
+</div>
 
 ```
 
