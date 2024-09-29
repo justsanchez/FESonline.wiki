@@ -26,7 +26,7 @@ First there's 'Cards'. Essentially the mini preview of each member
 
 The all-round **IMG**, and **ABOUT**, and now **Members Name** (S/O Jovani) text are wrapped around `<a>` tags that are used to call the modal popup for that specific 'Card'. _Meaning if the image or the about or the members name text is clicked, the modal opens_
 <br>
-This what called the modal to display
+This what calls the modal to display
 ```html
 <a class="button" href="#memebersNamePOPUP">
 </a>
@@ -48,6 +48,43 @@ This what called the modal to display
             </div>
         </div>
 </div>
+```
+
+Modal Blue-print (what is shown to the user after clicking the card)
+
+```HTML
+<div id="memebersNamePOPUP" class="modaloverlay">
+                <div class="modalstyles">
+                    <img class="imgSizingonCard" src="images/imgHere.img" alt="**Fill this in with what the img is attempting to show**"
+                        loading="lazy">
+                    <a class="closemodal" href="#memebersNamePOPUP"></a>
+                    <div class="modalcontent">
+                        <div>
+                            <h2 class="titleModal">Members Name</h2>
+                            <p class="roleModal">Members Role</p>
+                        </div>
+                        <div class="showDesktop">
+                            This will display on desktop (125 max word) 
+                        </div>
+                        <div class="showPhone">
+                            This will display on mobile (max 70 words)
+                        </div>
+                        <div class="showDesktop">
+                            This will the last fun facts on desktop if any 
+                        </div>
+
+                        <div class="logos borderForModal ">
+                            <div class=" socialbtns">
+                                <!--<li><a href="#" class="fa fa-lg fa-github"></a></li>-->
+                                <a class="linkedinIconModal fa fa-lg fa-linkedin iconStyle"
+                                    href="https://www.linkedin.com/in/memebersLinkedin"></a>
+                                <a class="fa fa-lg fa-envelope iconStyle" href="mailto:memebersEmail"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
 ```
 
 _now the fun part..._
