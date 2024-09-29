@@ -50,7 +50,7 @@ This what calls the modal to display
 </div>
 ```
 
-Modal Blue-print (what is shown to the user after clicking the card)
+#### Modal Blueprint (what is shown to the user after clicking the card)
 
 ```HTML
 <div id="memebersNamePOPUP" class="modaloverlay">
